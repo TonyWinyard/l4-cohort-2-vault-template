@@ -26,6 +26,6 @@ This is your vault. It is a folder of notes on your own laptop. Your own private
 
 - **Before each session:** open your vault in Obsidian.
 - **During:** take your notes in Obsidian.
-- **After:** commit and push in GitHub Desktop.
+- **After:** write what you remember in your session note, then commit and push in GitHub Desktop.
 
-The last one is the one people drop, and it is the one that saves your work.
+The last one is the one people drop, and it is the one that saves your work. How to write a session note: `Programme/Sessions/README`.
