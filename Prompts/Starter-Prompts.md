@@ -29,7 +29,7 @@ Add links between the notes in my vault using [[double square brackets]], wherev
 
 ## Prompt 6: after a session (writes; run it only after a commit and push)
 
-Change the number in the first line to your session number before you send this.
+Before you send this, change Session 4 and L4-Session-04 to your session number. Leave L4 as it is.
 
 I have just finished Session 4. Do these steps in order.
 1. In my Programme/Sessions folder, find the note called L4-Session-04. If there isn't one, make it by copying Programme/Sessions/Session-Template.
